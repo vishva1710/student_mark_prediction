@@ -1,0 +1,334 @@
+{
+  "mean": 60.18639999999999,
+  "median": 59.8,
+  "mode": [
+    59.8
+  ],
+  "variance": 94.97873250501003,
+  "std": 9.74570328426892,
+  "percentiles": {
+    "0.25": 53.35,
+    "0.5": 59.8,
+    "0.75": 67.4,
+    "0.9": 73.02000000000001
+  },
+  "correlation": {
+    "Study_Hours_Per_Week": {
+      "Study_Hours_Per_Week": 1.0,
+      "Attendance_Pct": 0.059857769492956604,
+      "Average": 0.7807014211863438
+    },
+    "Attendance_Pct": {
+      "Study_Hours_Per_Week": 0.059857769492956604,
+      "Attendance_Pct": 1.0,
+      "Average": 0.42352894531378993
+    },
+    "Average": {
+      "Study_Hours_Per_Week": 0.7807014211863438,
+      "Attendance_Pct": 0.42352894531378993,
+      "Average": 1.0
+    }
+  },
+  "covariance": {
+    "Study_Hours_Per_Week": {
+      "Study_Hours_Per_Week": 26.53015631262523,
+      "Attendance_Pct": 3.236172745490977,
+      "Average": 39.189349899799595
+    },
+    "Attendance_Pct": {
+      "Study_Hours_Per_Week": 3.236172745490977,
+      "Attendance_Pct": 110.17486428857711,
+      "Average": 43.324897474949864
+    },
+    "Average": {
+      "Study_Hours_Per_Week": 39.189349899799595,
+      "Attendance_Pct": 43.324897474949864,
+      "Average": 94.9787325050101
+    }
+  },
+  "subjects": {
+    "Math": 57.364,
+    "Python": 62.78,
+    "Statistics": 55.502,
+    "DBMS": 61.05,
+    "English": 64.236
+  },
+  "grades": {
+    "D": 174,
+    "C": 166,
+    "B": 77,
+    "E": 69,
+    "F": 8,
+    "A": 6
+  },
+  "at_risk": 49,
+  "results": {
+    "Pass": 492,
+    "Fail": 8
+  },
+  "Department": {
+    "CS": {
+      "size": 159,
+      "mean": 59.442767295597484
+    },
+    "Commerce": {
+      "size": 49,
+      "mean": 59.19183673469388
+    },
+    "ECE": {
+      "size": 94,
+      "mean": 61.60851063829787
+    },
+    "IT": {
+      "size": 119,
+      "mean": 59.37310924369748
+    },
+    "Mechanical": {
+      "size": 79,
+      "mean": 61.832911392405066
+    }
+  },
+  "Section": {
+    "A": {
+      "size": 156,
+      "mean": 60.28717948717948
+    },
+    "B": {
+      "size": 173,
+      "mean": 59.653179190751445
+    },
+    "C": {
+      "size": 171,
+      "mean": 60.63391812865497
+    }
+  },
+  "Gender": {
+    "Female": {
+      "size": 239,
+      "mean": 59.59581589958159
+    },
+    "Male": {
+      "size": 253,
+      "mean": 60.860869565217385
+    },
+    "Unknown": {
+      "size": 8,
+      "mean": 56.5
+    }
+  },
+  "Internet_Access": {
+    "No": {
+      "size": 88,
+      "mean": 57.23181818181818
+    },
+    "Yes": {
+      "size": 412,
+      "mean": 60.81747572815534
+    }
+  },
+  "iqr_flags_before_treatment": {
+    "Attendance_Pct": {
+      "lower": 50.750000000000014,
+      "upper": 108.14999999999999,
+      "ids": [
+        "S1343",
+        "S1316"
+      ]
+    },
+    "Study_Hours_Per_Week": {
+      "lower": -1.299999999999999,
+      "upper": 27.5,
+      "ids": [
+        "S1198",
+        "S1048",
+        "S1333",
+        "S1218",
+        "S1387",
+        "S1310",
+        "S1157"
+      ]
+    },
+    "Math": {
+      "lower": 21.0,
+      "upper": 93.0,
+      "ids": [
+        "S1454",
+        "S1398"
+      ]
+    },
+    "Python": {
+      "lower": 27.0,
+      "upper": 99.0,
+      "ids": []
+    },
+    "Statistics": {
+      "lower": 20.0,
+      "upper": 92.0,
+      "ids": [
+        "S1346",
+        "S1261",
+        "S1299",
+        "S1368",
+        "S1087",
+        "S1325",
+        "S1406"
+      ]
+    },
+    "DBMS": {
+      "lower": 26.5,
+      "upper": 94.5,
+      "ids": [
+        "S1206"
+      ]
+    },
+    "English": {
+      "lower": 30.5,
+      "upper": 98.5,
+      "ids": [
+        "S1157"
+      ]
+    }
+  },
+  "duplicates_removed": 10,
+  "before": {
+    "shape": [
+      510,
+      16
+    ],
+    "missing": {
+      "Student_ID": 0,
+      "Name": 0,
+      "Gender": 8,
+      "Department": 0,
+      "Section": 0,
+      "Attendance_Pct": 20,
+      "Study_Hours_Per_Week": 15,
+      "Internet_Access": 0,
+      "Parental_Education": 18,
+      "Extracurricular": 0,
+      "Math": 15,
+      "Python": 12,
+      "Statistics": 0,
+      "DBMS": 0,
+      "English": 10,
+      "Exam_Date": 0
+    },
+    "unique": {
+      "Student_ID": 500,
+      "Name": 234,
+      "Gender": 4,
+      "Department": 5,
+      "Section": 3,
+      "Attendance_Pct": 258,
+      "Study_Hours_Per_Week": 183,
+      "Internet_Access": 2,
+      "Parental_Education": 4,
+      "Extracurricular": 5,
+      "Math": 65,
+      "Python": 61,
+      "Statistics": 70,
+      "DBMS": 65,
+      "English": 64,
+      "Exam_Date": 12
+    },
+    "types": {
+      "Student_ID": "str",
+      "Name": "str",
+      "Gender": "str",
+      "Department": "str",
+      "Section": "str",
+      "Attendance_Pct": "float64",
+      "Study_Hours_Per_Week": "float64",
+      "Internet_Access": "str",
+      "Parental_Education": "str",
+      "Extracurricular": "str",
+      "Math": "float64",
+      "Python": "float64",
+      "Statistics": "float64",
+      "DBMS": "float64",
+      "English": "float64",
+      "Exam_Date": "datetime64[us]"
+    }
+  },
+  "after": {
+    "shape": [
+      500,
+      23
+    ],
+    "missing": {
+      "Student_ID": 0,
+      "Name": 0,
+      "Gender": 0,
+      "Department": 0,
+      "Section": 0,
+      "Attendance_Pct": 0,
+      "Study_Hours_Per_Week": 0,
+      "Internet_Access": 0,
+      "Parental_Education": 0,
+      "Extracurricular": 0,
+      "Math": 0,
+      "Python": 0,
+      "Statistics": 0,
+      "DBMS": 0,
+      "English": 0,
+      "Exam_Date": 0,
+      "HOD": 0,
+      "Block": 0,
+      "Total": 0,
+      "Average": 0,
+      "Grade": 0,
+      "Result": 0,
+      "At_Risk": 0
+    },
+    "unique": {
+      "Student_ID": 500,
+      "Name": 234,
+      "Gender": 3,
+      "Department": 5,
+      "Section": 3,
+      "Attendance_Pct": 258,
+      "Study_Hours_Per_Week": 178,
+      "Internet_Access": 2,
+      "Parental_Education": 5,
+      "Extracurricular": 5,
+      "Math": 65,
+      "Python": 61,
+      "Statistics": 70,
+      "DBMS": 65,
+      "English": 64,
+      "Exam_Date": 12,
+      "HOD": 5,
+      "Block": 4,
+      "Total": 177,
+      "Average": 177,
+      "Grade": 6,
+      "Result": 2,
+      "At_Risk": 2
+    },
+    "types": {
+      "Student_ID": "str",
+      "Name": "str",
+      "Gender": "str",
+      "Department": "str",
+      "Section": "str",
+      "Attendance_Pct": "float64",
+      "Study_Hours_Per_Week": "float64",
+      "Internet_Access": "str",
+      "Parental_Education": "str",
+      "Extracurricular": "str",
+      "Math": "float64",
+      "Python": "float64",
+      "Statistics": "float64",
+      "DBMS": "float64",
+      "English": "float64",
+      "Exam_Date": "datetime64[us]",
+      "HOD": "str",
+      "Block": "str",
+      "Total": "float64",
+      "Average": "float64",
+      "Grade": "str",
+      "Result": "str",
+      "At_Risk": "bool"
+    }
+  }
+}
